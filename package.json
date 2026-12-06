@@ -1,0 +1,9 @@
+{
+  "name": "tavora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tavora AI static site",
+  "scripts": {
+    "start": "npx --yes serve -l 3000"
+  }
+}
